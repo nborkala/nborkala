@@ -2,6 +2,8 @@
 
 <a href="https://nborkala.github.io"><img src="nb.png" width="96" alt="Nikodem Borkała, portfolio"></a>
 
+<sub>*Click on the logo to see more about me*</sub>
+
 ### Nikodem Borkała
 
 Computer science student at AGH University of Krakow.<br>
